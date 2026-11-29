@@ -1987,6 +1987,12 @@
       "windMax": 10.17,
       "gustMax": 11.4,
       "cond": "moderate"
+    },
+    "2026-11-28": {
+      "waveMax": 2.36,
+      "windMax": null,
+      "gustMax": null,
+      "cond": "rough"
     }
   }
 }
