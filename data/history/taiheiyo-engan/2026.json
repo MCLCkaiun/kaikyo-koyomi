@@ -1990,8 +1990,14 @@
     },
     "2026-11-28": {
       "waveMax": 3.94,
-      "windMax": null,
-      "gustMax": null,
+      "windMax": 17.76,
+      "gustMax": 23.5,
+      "cond": "severe"
+    },
+    "2026-11-29": {
+      "waveMax": 3.6,
+      "windMax": 19.86,
+      "gustMax": 25.6,
       "cond": "severe"
     }
   }

@@ -1978,20 +1978,26 @@
     },
     "2026-11-26": {
       "waveMax": 0.46,
-      "windMax": null,
-      "gustMax": null,
-      "cond": "calm"
+      "windMax": 8.72,
+      "gustMax": 12.7,
+      "cond": "moderate"
     },
     "2026-11-27": {
       "waveMax": 0.26,
-      "windMax": null,
-      "gustMax": null,
+      "windMax": 5.29,
+      "gustMax": 10.8,
       "cond": "calm"
     },
     "2026-11-28": {
       "waveMax": 1.28,
-      "windMax": null,
-      "gustMax": null,
+      "windMax": 15.82,
+      "gustMax": 25.6,
+      "cond": "rough"
+    },
+    "2026-11-29": {
+      "waveMax": 1.06,
+      "windMax": 13.34,
+      "gustMax": 20.3,
       "cond": "moderate"
     }
   }
