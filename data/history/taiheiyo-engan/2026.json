@@ -2005,6 +2005,18 @@
       "windMax": 15.47,
       "gustMax": 20.8,
       "cond": "rough"
+    },
+    "2026-12-01": {
+      "waveMax": 2.58,
+      "windMax": 16.97,
+      "gustMax": 21.9,
+      "cond": "rough"
+    },
+    "2026-12-02": {
+      "waveMax": 1.64,
+      "windMax": 9.43,
+      "gustMax": 12.4,
+      "cond": "moderate"
     }
   }
 }
