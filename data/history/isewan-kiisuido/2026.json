@@ -2023,6 +2023,12 @@
       "windMax": 14.37,
       "gustMax": 19.7,
       "cond": "rough"
+    },
+    "2026-12-04": {
+      "waveMax": 1.22,
+      "windMax": 15.69,
+      "gustMax": 26.7,
+      "cond": "rough"
     }
   }
 }
