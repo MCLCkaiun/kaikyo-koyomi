@@ -2035,6 +2035,12 @@
       "windMax": 11.04,
       "gustMax": 14.7,
       "cond": "moderate"
+    },
+    "2026-12-06": {
+      "waveMax": 1.84,
+      "windMax": 13.78,
+      "gustMax": 20.5,
+      "cond": "moderate"
     }
   }
 }
