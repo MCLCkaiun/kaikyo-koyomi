@@ -2103,10 +2103,16 @@
       "cond": "moderate"
     },
     "2026-12-17": {
-      "waveMax": 0.82,
-      "windMax": null,
-      "gustMax": null,
-      "cond": "calm"
+      "waveMax": 0.86,
+      "windMax": 11.59,
+      "gustMax": 21.4,
+      "cond": "moderate"
+    },
+    "2026-12-18": {
+      "waveMax": 0.58,
+      "windMax": 10.06,
+      "gustMax": 14.5,
+      "cond": "moderate"
     }
   }
 }
