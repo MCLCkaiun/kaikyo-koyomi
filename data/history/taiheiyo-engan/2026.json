@@ -2131,6 +2131,12 @@
       "windMax": 15.31,
       "gustMax": 22,
       "cond": "severe"
+    },
+    "2026-12-22": {
+      "waveMax": 2.8,
+      "windMax": 10.22,
+      "gustMax": 16.1,
+      "cond": "rough"
     }
   }
 }
