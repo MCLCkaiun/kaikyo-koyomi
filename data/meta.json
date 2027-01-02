@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01",
-  "recordedDays": 3287,
+  "updated": "2027-01-02",
+  "recordedDays": 3288,
   "routes": {
     "setonaikai": {
       "name": "瀬戸内",
@@ -13,11 +13,12 @@
         2023,
         2024,
         2025,
-        2026
+        2026,
+        2027
       ],
       "waveStart": "2021-10-01",
       "windStart": "2018-01-01",
-      "lastRecorded": "2026-12-31"
+      "lastRecorded": "2027-01-01"
     },
     "taiheiyo-engan": {
       "name": "太平洋沿岸(東海〜関東)",
@@ -30,11 +31,12 @@
         2023,
         2024,
         2025,
-        2026
+        2026,
+        2027
       ],
       "waveStart": "2021-10-01",
       "windStart": "2018-01-01",
-      "lastRecorded": "2026-12-31"
+      "lastRecorded": "2027-01-01"
     },
     "isewan-kiisuido": {
       "name": "伊勢湾〜紀伊水道",
@@ -47,11 +49,12 @@
         2023,
         2024,
         2025,
-        2026
+        2026,
+        2027
       ],
       "waveStart": "2021-10-01",
       "windStart": "2018-01-01",
-      "lastRecorded": "2026-12-31"
+      "lastRecorded": "2027-01-01"
     },
     "kyushu-seigan": {
       "name": "九州西岸(玄界灘〜五島灘)",
@@ -64,11 +67,12 @@
         2023,
         2024,
         2025,
-        2026
+        2026,
+        2027
       ],
       "waveStart": "2021-10-01",
       "windStart": "2018-01-01",
-      "lastRecorded": "2026-12-31"
+      "lastRecorded": "2027-01-01"
     }
   }
 }

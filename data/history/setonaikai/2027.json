@@ -1,0 +1,12 @@
+{
+  "route": "setonaikai",
+  "year": 2027,
+  "days": {
+    "2027-01-01": {
+      "waveMax": 1.06,
+      "windMax": 16.53,
+      "gustMax": 27.5,
+      "cond": "rough"
+    }
+  }
+}

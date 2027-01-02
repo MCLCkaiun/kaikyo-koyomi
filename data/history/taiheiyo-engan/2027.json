@@ -1,0 +1,12 @@
+{
+  "route": "taiheiyo-engan",
+  "year": 2027,
+  "days": {
+    "2027-01-01": {
+      "waveMax": 4.54,
+      "windMax": 22.46,
+      "gustMax": 30.8,
+      "cond": "severe"
+    }
+  }
+}

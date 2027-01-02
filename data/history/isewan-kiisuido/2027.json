@@ -1,0 +1,12 @@
+{
+  "route": "isewan-kiisuido",
+  "year": 2027,
+  "days": {
+    "2027-01-01": {
+      "waveMax": 1.8,
+      "windMax": 19.32,
+      "gustMax": 32.2,
+      "cond": "severe"
+    }
+  }
+}

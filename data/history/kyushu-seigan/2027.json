@@ -1,0 +1,12 @@
+{
+  "route": "kyushu-seigan",
+  "year": 2027,
+  "days": {
+    "2027-01-01": {
+      "waveMax": 3.04,
+      "windMax": 19.27,
+      "gustMax": 26.5,
+      "cond": "severe"
+    }
+  }
+}
